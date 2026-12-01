@@ -1,0 +1,12 @@
+[submodule "chapter_3/UVaFTLE-FPGA"]
+	path = chapter_3/UVaFTLE-FPGA
+	url = https://github.com/uva-trasgo/UVaFTLE
+	branch = fpga
+[submodule "chapter_4/DE"]
+	path = chapter_4/DE
+	url = https://github.com/mdccUVa/de-fpga
+	branch = main
+[submodule "chapter_5/EPSILOD-Het"]
+	path = chapter_5/EPSILOD-Het
+	url = https://gitlab.com/trasgo-group-valladolid/epsilod
+	branch = master
